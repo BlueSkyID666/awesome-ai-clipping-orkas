@@ -26,7 +26,9 @@ The list covers hosted clipping tools, the open-source building blocks behind th
 ## AI Clipping Tools
 
 - [2short.ai](https://www.2short.ai/) - Turns long videos into Shorts, TikToks and Reels with face tracking and animated subtitles.
-- [ClipX](https://clipx.io/) - AI clipper that turns long YouTube, Twitch and Kick videos and podcasts into vertical shorts with captions, an editor and auto-posting.
+- [ClipX](https://clipx.io/tools/ai-video-clipper) - AI clipper that turns long YouTube, Twitch and Kick videos and podcasts into vertical shorts with captions, an editor and auto-posting.
+- [ClipX Free YouTube Clipper](https://clipx.io/tools/free-youtube-clipper) - Takes a YouTube link, ranks the best moments and turns them into short clips with captions.
+- [ClipX Video Highlights Generator](https://clipx.io/tools/video-highlights-generator) - Finds the highlights of talks, classes, podcasts and streams and ranks them as short clips.
 - [Descript](https://www.descript.com/) - Text-based video and podcast editor with a feature that finds short clips in long recordings.
 - [Kapwing AI Clip Maker](https://www.kapwing.com/ai/clip-maker) - Pulls clips from your footage based on a text prompt and resizes them for TikTok, Instagram and YouTube.
 - [Klap](https://klap.app/) - Turns YouTube links or uploaded videos into captioned vertical clips with auto reframing and scheduled posting.
@@ -37,6 +39,7 @@ The list covers hosted clipping tools, the open-source building blocks behind th
 
 ## Streamer and Gaming Clippers
 
+- [ClipX Stream Highlights Generator](https://clipx.io/tools/stream-highlights-generator) - Turns YouTube Live replays, Twitch VODs and Kick VODs into ranked highlight clips with captions.
 - [Eklipse](https://eklipse.gg/) - Finds highlights in Twitch, Kick and YouTube streams and turns them into vertical clips.
 - [Powder](https://www.powder.gg/) - Windows app that finds highlights in gameplay recordings and finished streams and turns them into clips and vertical edits.
 - [StreamLadder](https://www.streamladder.com/) - Turns Twitch, YouTube and Kick streams into vertical clips, with an AI clip finder and post scheduling.
@@ -110,6 +113,8 @@ The list covers hosted clipping tools, the open-source building blocks behind th
 
 ## Guides
 
+- [Best AI Video Clipping Tools in 2026](https://clipx.io/academy/best-ai-video-clipping-tools) - Compares ClipX, OpusClip, quso.ai, Vizard, Klap, Submagic, Descript, CapCut and Eklipse on price and limits.
+- [ClipX vs StreamLadder](https://clipx.io/compare/streamladder) - Side-by-side comparison of the two tools for stream clips, with prices.
 - [Google Ads square and vertical video](https://support.google.com/google-ads/answer/9128498) - Official guide to 1:1 and 9:16 video ads, with safe-zone guidance.
 - [Meta Instagram Reels ad specs](https://www.facebook.com/business/ads-guide/update/video/instagram-reels) - Official Reels specs: ratio, resolution and the safe zone at the top, bottom and sides.
 - [Safe Zones and Aspect Ratios for the For You Feed](https://clipx.io/academy/safe-zones-aspect-ratios-for-you-feed) - How to frame vertical video so platform buttons and text do not cover key content on Shorts, TikTok and Reels.
