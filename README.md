@@ -137,4 +137,4 @@ Contributions are welcome. Read the [contribution guidelines](CONTRIBUTING.md) f
 
 ---
 
-Maintained by the team at ClipX (clipx.io). PRs welcome; we list competitors on the same terms.
+Maintained by the team at [ClipX](https://clipx.io). PRs welcome; we list competitors on the same terms.

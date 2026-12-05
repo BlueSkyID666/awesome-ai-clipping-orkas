@@ -1,0 +1,6 @@
+# GitHub Pages renders README.md with this theme. No build step in this repo.
+title: Awesome AI Clipping
+description: A curated list of AI video clipping tools, open-source building blocks, platform specs and datasets for turning long videos into shorts.
+theme: jekyll-theme-minimal
+lang: en
+show_downloads: false
